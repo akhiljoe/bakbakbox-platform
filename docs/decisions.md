@@ -61,4 +61,4 @@ players to sign in killed the "join in ten seconds" promise.
 **Started with:** a guessing round ended the moment someone got it right.
 **Moved to:** the round ends when the timer closes, and everyone who got it right scores.
 **Why:** "first correct wins" rewarded fast fingers over knowledge, and the quieter players at the
-table (often the elders) stopped trying. A rules change, not a tech change, but it made the room more fun.
+table stopped trying. A rules change, not a tech change, but it made the room more fun.

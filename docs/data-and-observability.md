@@ -43,7 +43,7 @@ the game doesn't notice.
 
 The questions and prompts are data, not code:
 
-- Every content item has a **common envelope** (game, language, status, family-friendliness rating, etc.)
+- Every content item has a **common envelope** (game, language, status, how spicy it is, etc.)
   plus a **game-specific payload**.
 - One **shared schema package** validates content in both the game server and the content tool, so there's
   no way for the two to drift apart.

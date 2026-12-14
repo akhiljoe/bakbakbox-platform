@@ -54,11 +54,10 @@ A tour of the platform from the point of view of the people using it.
 
 Rooms take up to **12 players**, plus spectators.
 
-## 🇮🇳 Made for Indian groups
+## 🇮🇳 Made for Indian friend groups
 
-- Content shaped around Indian life: family dynamics, cricket, films, food and festivals.
-- **Family mode** by default, so it works with grandparents in the room.
-- Designed for the occasions people actually gather for: festivals, weddings, college reunions and office
-  get-togethers.
+- Content shaped around life in India: cricket, films, food, college days and group-chat drama.
+- Games about *you*. Fakey and the Host's own questions turn your friends' stories and photos into the game.
+- Built for game nights, house parties and trips, wherever a group ends up in one room.
 
 <!-- media/: add one screenshot per section -->

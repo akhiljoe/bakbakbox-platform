@@ -11,15 +11,18 @@
 
 ## What is this?
 
-You know that moment at a family get-together or a college reunion when everyone is on their phone?
-BakBakBox turns that around: the phones become the way you play *together*.
+My friends and I have always had game nights. The games were great; the setup wasn't. Scraps of paper,
+someone keeping score in their notes app, one phone passed around the room, arguments about who said what
+first. So I built the thing we were missing.
+
+BakBakBox turns the phones everyone is already holding into game controllers, and the TV into the board.
 
 - One person is the **Host**. They open BakBakBox on a laptop or a TV.
 - Everyone else **joins from their phone** with a 4-letter room code. No app to install, no sign-up.
 - The big screen shows the questions, the timer and the funny reveals. The phones are for answering, voting and lying to your friends.
 
-It's built for Indian groups: the humour, the references and the way families actually play together
-(grandparents included).
+It's built for Indian friend groups: the humour, the references, and the kind of chaos that happens when
+ten friends are in one room.
 
 > The source code is private. This repo is the public home of the project: what it is, how it's built,
 > and the problems I ran into along the way.
@@ -36,7 +39,8 @@ It's built for Indian groups: the humour, the references and the way families ac
 - 🖼️ **Bring your own questions.** Hosts write their own quiz sets, complete with photos and sounds.
 - 🔁 **Phones sleep, games don't.** Lock your phone, come back, and you're in the same seat with the same score.
 - 👀 **Late joiners watch live** and react with emojis until the next game.
-- 👨‍👩‍👧 **Family mode** by default, so it works with grandparents in the room.
+- 🎭 **Bluffing, hidden roles, quizzes and guessing games**, so the night doesn't feel like the same game
+  seven times.
 
 👉 Full tour: [What you can do with BakBakBox](docs/features.md)
 
@@ -127,9 +131,12 @@ More detail:
 
 ## Why I built it
 
-I'm a data engineer by day. I wanted to build something end to end: real-time systems, product design,
-infrastructure and running something live that real people use. Party games turned out to be a great
-excuse. They need low latency, they can't crash mid-game (people notice!), and the feedback is instant:
-either the room is laughing or it isn't.
+For our own game nights, first. We kept playing these games with pen, paper and a lot of shouting, and I
+knew the technology could make them better.
+
+It was also a chance to build something end to end as a data engineer: real-time systems, product design,
+infrastructure, and running something live that real people use. Party games are a great test. They need
+low latency, they can't crash mid-game (your friends *will* notice), and the feedback is instant: either
+the room is laughing or it isn't. My friends are still the first play-testers of every new game.
 
 📬 Happy to walk through any part of it, just reach out.

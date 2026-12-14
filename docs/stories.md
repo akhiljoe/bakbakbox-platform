@@ -53,10 +53,10 @@ small when moving to a cloud VM, and I re-ran the same test there.
 
 ---
 
-## 👴 The quiet players stopped playing
+## 🐢 The quiet players stopped playing
 
-**What happened:** in the guessing game, the round ended as soon as someone got the answer. Watching
-real families play, the same two fast people won every round, and everyone else gave up.
+**What happened:** in the guessing game, the round ended as soon as someone got the answer. On our game
+nights the same two fast-fingered friends won every round, and everyone else gave up.
 
 **What I found:** it wasn't a bug, it was the design.
 
