@@ -26,6 +26,22 @@ It's built for Indian groups: the humour, the references and the way families ac
 
 ---
 
+## What you can do
+
+- 📱 **Join in ten seconds.** Scan a QR or type a 4-letter code. No app, no account, works on mobile data.
+- 🤫 **Private answers, public reveals.** You answer secretly on your phone, and the TV reveals everything at once.
+- 📺 **Any screen is the stage.** Smart TV, laptop, projector or Chromecast.
+- 👑 **The Host is in charge.** Pick games, tune timers and rules, play along or just run it, and move the
+  controls to your phone mid-game.
+- 🖼️ **Bring your own questions.** Hosts write their own quiz sets, complete with photos and sounds.
+- 🔁 **Phones sleep, games don't.** Lock your phone, come back, and you're in the same seat with the same score.
+- 👀 **Late joiners watch live** and react with emojis until the next game.
+- 👨‍👩‍👧 **Family mode** by default, so it works with grandparents in the room.
+
+👉 Full tour: [What you can do with BakBakBox](docs/features.md)
+
+---
+
 ## The games
 
 | Game | In one line |
@@ -102,7 +118,7 @@ More detail:
 ## By the numbers (roughly)
 
 - 7 live games, each with its own art, rules and sounds
-- Rooms of up to 13 players, plus any number of TVs watching
+- Rooms of up to 12 players, plus spectators and any number of TVs
 - Thousands of automated tests: unit, browser end-to-end and load
 - Load-tested to a few thousand simultaneous players on a 2-core VM
 - About 7 months of steady building, nights and weekends
