@@ -54,7 +54,7 @@ what valid content looks like.
 ### 9. Simplest sign-in that works *(changed my mind)*
 **Started with:** email magic links.
 **Moved to:** Google sign-in only, and only for Hosts. Players never sign in.
-**Why:** magic-link emails were slow and landed in spam, which is fatal when a room is waiting. And asking
+**Why:** one tap beats "go check your email" when a room is waiting. And asking
 players to sign in killed the "join in ten seconds" promise.
 
 ### 10. Rounds end when the timer ends *(changed my mind)*
