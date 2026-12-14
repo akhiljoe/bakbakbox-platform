@@ -22,38 +22,7 @@ phone, tablet and desktop sizes.
 
 ## The big picture
 
-```mermaid
-flowchart TB
-    subgraph Clients["Browsers (no app install)"]
-        direction LR
-        HOST["Host"]
-        TV["TV / display"]
-        PH["Players' phones"]
-    end
-
-    EDGE["Cloudflare<br/>(TLS, caching, tunnel)"]
-    PROXY["Reverse proxy"]
-
-    subgraph App["Game server (one Node.js process)"]
-        direction TB
-        RT["Real-time layer<br/>(WebSockets)"]
-        ENG["Game engine<br/>rooms · timers · scoring"]
-        GAMES["Game modules<br/>Fakey · Hunters · Voyagers · ..."]
-        API["HTTP API<br/>sign-in · content · uploads"]
-        RT --> ENG --> GAMES
-    end
-
-    CMS["Content tool<br/>(separate app)"]
-    PG[("PostgreSQL")]
-    S3[("Object storage")]
-    GRAF["Grafana<br/>dashboards + alerts"]
-
-    Clients --> EDGE --> PROXY --> App
-    App --> PG
-    App --> S3
-    CMS --> PG
-    App -.metrics.-> GRAF
-```
+![Architecture](../media/diagrams/architecture.png)
 
 ---
 
@@ -79,15 +48,7 @@ connections or touch the database. It receives events ("player submitted", "time
 new state. The platform does everything else. That's why adding a game doesn't mean touching the core,
 and why games are easy to test.
 
-```mermaid
-flowchart LR
-    E["Event<br/>(answer, vote, timer)"] --> M["Game module<br/>(pure rules)"]
-    S["Current state"] --> M
-    M --> N["New state"]
-    M --> O["What to show<br/>(per audience)"]
-    N --> P["Platform<br/>timers · broadcast · persistence"]
-    O --> P
-```
+![Games are plug-ins](../media/diagrams/game-plugin.png)
 
 ### 5. Phones are unreliable, so reconnecting is built in
 Phones lock, switch apps, drop Wi-Fi and run out of battery mid-round. Every player carries a token that

@@ -17,13 +17,7 @@ fix and check the test turns red again. A test that passes no matter what isn't 
 
 ## Layers of testing
 
-```mermaid
-flowchart LR
-    U["Unit + property tests<br/>(rules, scoring)"] --> I["Integration<br/>(real database, real storage)"]
-    I --> E["Browser end-to-end<br/>(Host + TV + phones together)"]
-    E --> L["Load tests<br/>(thousands of fake players)"]
-    L --> M["Manual play-test<br/>with real people"]
-```
+![Layers of testing](../media/diagrams/testing-layers.png)
 
 - **Property-based tests** throw thousands of random sequences of joins, answers and disconnects at the
   game rules and check nothing impossible ever happens (like negative scores or a player in two seats).

@@ -6,28 +6,7 @@ The life of a BakBakBox room, from typing in a code to the final scoreboard.
 
 ## A night in five steps
 
-```mermaid
-sequenceDiagram
-    actor Host
-    participant TV
-    participant Server
-    actor Players as Players (phones)
-
-    Host->>Server: Create room
-    Server-->>Host: Room code "KXRP"
-    Server-->>TV: Show code + QR
-    Players->>Server: Join "KXRP" with name + avatar
-    Server-->>TV: Lobby fills up 🎉
-    Host->>Server: Pick a game, start
-    loop Each round
-        Server-->>TV: Question + timer
-        Server-->>Players: Your turn to answer
-        Players->>Server: Answers / votes
-        Server-->>TV: Big reveal + scores
-    end
-    Server-->>TV: Final podium 🏆
-    Server->>Server: Save game history
-```
+![A game night, step by step](../media/diagrams/game-night.png)
 
 1. **Create.** The Host opens the site and gets a 4-letter room code. The TV shows the code and a QR.
 2. **Join.** Players scan or type the code, pick a name and an avatar, and land in the Lobby.
@@ -42,18 +21,7 @@ sequenceDiagram
 
 Every game, however different it feels, moves through phases like these:
 
-```mermaid
-stateDiagram-v2
-    [*] --> Lobby
-    Lobby --> Intro: Host starts
-    Intro --> Answering
-    Answering --> Voting: timer ends or everyone answered
-    Voting --> Reveal
-    Reveal --> Scores
-    Scores --> Answering: next round
-    Scores --> Podium: last round
-    Podium --> Lobby: play again
-```
+![The phases of a round](../media/diagrams/round-phases.png)
 
 Not every game uses every phase. Quiz Night has no voting, and Hunters has night and day phases instead.
 The engine treats phases as data, so each game declares its own.

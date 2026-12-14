@@ -5,7 +5,6 @@
 ▶ **Play it:** [bakbakbox.com](https://bakbakbox.com)
 
 <!-- media/hero.gif: TV screen + 3 phones playing a round -->
-![BakBakBox in action](media/hero.gif)
 
 ---
 
@@ -64,32 +63,7 @@ ten friends are in one room.
 
 ## How it's built (the short version)
 
-```mermaid
-flowchart LR
-    subgraph Room["🏠 The living room"]
-        TV["📺 TV / laptop<br/>(game board)"]
-        H["💻 Host controls"]
-        P1["📱 Phone"]
-        P2["📱 Phone"]
-        P3["📱 Phone"]
-    end
-
-    subgraph Cloud["☁️ Server"]
-        GS["Game server<br/>(real-time engine)"]
-        DB[("Database<br/>accounts, content,<br/>game history")]
-        OBJ[("File storage<br/>photos, sounds")]
-        MON["Monitoring<br/>& alerts"]
-    end
-
-    TV <-->|live updates| GS
-    H <-->|live updates| GS
-    P1 <-->|live updates| GS
-    P2 <-->|live updates| GS
-    P3 <-->|live updates| GS
-    GS --> DB
-    GS --> OBJ
-    GS -.metrics.-> MON
-```
+![How BakBakBox works](media/diagrams/overview.png)
 
 - **One server runs every room.** Phones and the TV hold a live connection to it. The server owns the clock,
   the scores and the rules; the screens only show what the server tells them.

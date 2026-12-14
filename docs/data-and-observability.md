@@ -9,22 +9,7 @@ store it, and how to know the system is healthy without staring at it.
 
 I kept to three kinds of storage and deliberately didn't add more.
 
-```mermaid
-flowchart LR
-    subgraph Hot["Live game (in memory)"]
-        R["Rooms, players,<br/>timers, scores"]
-    end
-
-    subgraph Durable["Durable"]
-        PG[("PostgreSQL<br/>accounts · content ·<br/>game history")]
-        OS[("Object storage<br/>photos · sounds ·<br/>event logs")]
-    end
-
-    R -->|end of game| PG
-    R -->|async, batched| OS
-    CMS["Content tool"] --> PG
-    PG -->|questions for a round| R
-```
+![Where data lives](../media/diagrams/data-flow.png)
 
 | Data | Where | Why there |
 |---|---|---|
@@ -65,14 +50,7 @@ The questions and prompts are data, not code:
 
 ## Observability
 
-```mermaid
-flowchart LR
-    S["Game server"] -->|metrics| P["Prometheus format"]
-    P --> G["Grafana dashboards"]
-    G --> A["Alerts"]
-    S -->|structured JSON logs| L["Logs"]
-    U["Uptime check"] -->|/healthz| S
-```
+![Observability](../media/diagrams/observability.png)
 
 What I watch:
 - **Event loop lag.** The single most important number. If it climbs, the server is too busy and players
