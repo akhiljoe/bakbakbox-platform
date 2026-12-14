@@ -4,7 +4,7 @@
 
 ▶ **Play it:** [bakbakbox.com](https://bakbakbox.com)
 
-<!-- media/hero.gif: TV screen + 3 phones playing a round -->
+![7 games, one platform](media/games.png)
 
 ---
 
@@ -45,6 +45,21 @@ ten friends are in one room.
 
 ---
 
+## See it in action
+
+**The Lobby:** the Host's screen. Room code, the TV link, and the games to pick from.
+
+![The Lobby](media/screens/lobby.png)
+
+**A round of Fakey:** the question on the TV, and the big reveal on a player's phone.
+
+<p>
+  <img src="media/screens/fakey-tv-question.png" alt="Fakey question on the TV" width="68%"/>
+  <img src="media/screens/fakey-phone-reveal.png" alt="Fakey reveal on a phone" width="28%"/>
+</p>
+
+---
+
 ## The games
 
 | Game | In one line |
@@ -57,7 +72,6 @@ ten friends are in one room.
 | **Overrated** | Someone wrote a very emotional review. Work out what they were reviewing. |
 | **Quiz Night** | The Host asks, you answer. The Host is always right, even when they're not. |
 
-<!-- media/games-grid.png: one screenshot per game -->
 
 ---
 
